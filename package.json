@@ -1,0 +1,8 @@
+{
+  "name": "emba-strategic-communications-coach",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.22.0"
+  }
+}
